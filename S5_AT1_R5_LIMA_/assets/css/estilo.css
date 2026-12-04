@@ -1,0 +1,90 @@
+/* Página */
+body {
+    background-color: #E8EEF3;
+    color: #222222;
+    font-family: Arial;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #163A59;
+    color: white;
+    text-align: center;
+    position: relative;
+}
+
+/* Títulos */
+h2 {
+    color: #163A59;
+}
+
+/* Seções */
+section {
+    background-color: white;
+}
+
+/* Rodapé */
+footer {
+    background-color: #163A59;
+    color: white;
+    text-align: center;
+}
+
+/* Tabelas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 8px;
+    border: 1px solid #AAB7C4;
+}
+
+th {
+    background-color: #245B80;
+    color: white;
+}
+
+/* Formulário */
+input, select, textarea {
+    padding: 5px;
+    margin: 5px;
+}
+
+/* Botões */
+button {
+    background-color: #245B80;
+    color: white;
+    padding: 8px;
+}
+
+button:hover {
+    background-color: #163A59;
+}
+
+/* Telas pequenas */
+@media (max-width: 600px) {
+    main {
+        margin: 10px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
+
+/* Conteúdo principal */
+#conteudo-principal {
+    padding: 10px;
+}
+
+/* Listas */
+.lista-categorias {
+    margin: 10px;
+}
+
+/* Campos lado a lado */
+.linha-dupla {
+    display: flex;
+}
